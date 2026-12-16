@@ -3,7 +3,7 @@
 ys-e01-parser 1.0.0 is Yamato Security's fork of Elijah Brigham's
 [ewf-image](https://github.com/ebrig/ewf-image); the versions before it are ewf-image's.
 
-## 1.0.0 (Unreleased)
+## 1.0.0 - 2026-12-16
 
 First version of Yamato Security's EWF reader, the E01 reader of Juntei: ewf-image at `04137ee`,
 imported with its history. (@YamatoSecurity)
